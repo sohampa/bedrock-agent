@@ -3,8 +3,7 @@
 This project was created with the [AgentCore CLI](https://github.com/aws/agentcore-cli).
 
 ## Project Structure
-aptget
-```
+//mycode aptget
 my-project/
 ├── AGENTS.md               # AI coding assistant context
 ├── agentcore/
