@@ -1,5 +1,6 @@
 # AgentCore  Project
-what was expected outcome
+what was expected outcome let's consider that you have completed the task
+but when
 This project was created with the [AgentCore CLI](https://github.com/aws/agentcore-cli).
 
 ## Project Structure
